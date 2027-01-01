@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import './App.css';
 
- const API = 'http://localhost:3000/api';
+const API = 'https://banking-system-api-2lhz.onrender.com/api';
 
 function App() {
   const [token, setToken] = useState(localStorage.getItem('bank_token') || '');
