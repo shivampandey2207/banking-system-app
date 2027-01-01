@@ -7,3 +7,10 @@ backend/.env
 *.db
 *.sqlite
 .DS_Store
+.vscode/*.exe
+.vscode/*.c
+.vscode/*.cpp
+.vscode/*.cc
+.vscode/*.py
+__pycache__/
+*.pyc
