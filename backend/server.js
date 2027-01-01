@@ -12,7 +12,7 @@ app.use(cors());
 app.use(express.json());
 
 const SECRET = process.env.JWT_SECRET || 'change-this-secret-for-real-use';
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 // ---------- Database ----------
 const db = new Database('bank.db');
