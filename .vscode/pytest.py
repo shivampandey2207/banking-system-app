@@ -1,0 +1,5 @@
+a=int(input("enter the initial number:"))
+d=int(input("enter common difference :"))
+n=int(input("last number"))
+x=(n/2)*(2*a+(n-1)*d)
+print(x)

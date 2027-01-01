@@ -1,0 +1,5 @@
+{
+  "appId": "com.bankingsystem.app",
+  "appName": "Banking System",
+  "webDir": "frontend/dist"
+}
